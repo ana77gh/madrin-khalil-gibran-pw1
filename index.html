@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madrin Khalil Gibran | 3D Rigger</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syncopate:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+
+    <!-- Three.js CDN -->
+    <script async src="https://unpkg.com/es-module-shims@1.6.3/dist/es-module-shims.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.154.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.154.0/examples/jsm/"
+        }
+      }
+    </script>
+</head>
+
+<body>
+    <div id="canvas-container"></div>
+    <div class="bg-overlay"></div>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <nav class="navbar">
+        <div class="logo">MKG<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Start</a></li>
+            <li><a href="#about">Bio</a></li>
+            <li><a href="#portfolio">Works</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <p class="eyebrow">The Digital Puppeteer</p>
+                <h1 class="glitch" data-text="MADRIN KHALIL GIBRAN">MADRIN KHALIL GIBRAN</h1>
+                <h2>Senior 3D Rigger <span class="highlight">//</span> 6 YOE</h2>
+                <div class="cta-container">
+                    <a href="#portfolio" class="btn primary">View Rigs</a>
+                    <a href="#contact" class="btn secondary">Hire Me</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL TO INITIALIZE</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="section-header">
+                <h3>01. Identity</h3>
+                <div class="line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="lead">Breathing life into static geometry.</p>
+                    <p>I am a specialized 3D Rigger with over 6 years of experience in the animation industry. My
+                        expertise lies in building robust, flexible, and animator-friendly control systems. From complex
+                        facial rigs to mechanical structures, I ensure every vertex moves exactly how it should.</p>
+                    <ul class="skills-list">
+                        <li>Maya API / Python</li>
+                        <li>Facial Rigging</li>
+                        <li>Mechanical Rigging</li>
+                        <li>Unreal Engine Integration</li>
+                        <li>Cloth & Hair Simulation</li>
+                        <li>Tool Development</li>
+                    </ul>
+                </div>
+                <div class="about-visual">
+                    <!-- Placeholder for a rigging diagram or profile image -->
+                    <div class="frame">
+                        <div class="tech-circle"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="content-section">
+            <div class="section-header">
+                <h3>02. Selected Works</h3>
+                <div class="line"></div>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Portfolio items would go here. Using placeholders. -->
+                <article class="project-card">
+                    <div class="card-image-placeholder" style="background: #1a1a1a;">
+                        <span class="overlay-text">BIO-MECH SUIT</span>
+                    </div>
+                    <div class="card-info">
+                        <h4>Bio-Mech Suit</h4>
+                        <p>Advanced mechanical articulation with soft-tissue deformation.</p>
+                        <ul class="tags">
+                            <li>Maya</li>
+                            <li>Python</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="card-image-placeholder" style="background: #1a1a1a;">
+                        <span class="overlay-text">CHARACTER_01</span>
+                    </div>
+                    <div class="card-info">
+                        <h4>Protagonist 'Kai'</h4>
+                        <p>Full body rig with advanced facial system (ArKit compatible).</p>
+                        <ul class="tags">
+                            <li>Facial</li>
+                            <li>Biped</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="card-image-placeholder" style="background: #1a1a1a;">
+                        <span class="overlay-text">DRAGON CREATURE</span>
+                    </div>
+                    <div class="card-info">
+                        <h4>Quadruped Dragon</h4>
+                        <p>Complex deformation system for wings and tail dynamics.</p>
+                        <ul class="tags">
+                            <li>Creature</li>
+                            <li>Dynamics</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <div class="section-header">
+                <h3>03. uplink</h3>
+                <div class="line"></div>
+            </div>
+            <div class="contact-wrapper">
+                <h2>Ready to animate?</h2>
+                <a href="mailto:email@example.com" class="email-link">madrin.rigs@email.com</a>
+                <div class="socials">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">ArtStation</a>
+                    <a href="#">Vimeo</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Madrin Khalil Gibran. System Online.</p>
+        </footer>
+    </main>
+
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/3d-bg.js"></script>
+</body>
+
+</html>
