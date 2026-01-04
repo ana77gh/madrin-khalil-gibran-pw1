@@ -1,4 +1,6 @@
-import * as THREE from 'three';
+// Removed import * as THREE from 'three'; 
+// We are using the global THREE object loaded via CDN script in index.html
+
 
 const container = document.getElementById('canvas-container');
 
